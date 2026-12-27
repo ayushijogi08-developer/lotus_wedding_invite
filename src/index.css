@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warm Festive Palette */
+  --color-maroon: #8E1B2F;
+  --color-rani: #C2185B;
+  --color-marigold: #F4A11D;
+  --color-gold: #C9982F;
+  --color-peach: #FFF1E0;
+  --color-brown: #4A2A20;
+
+  /* Typography */
+  --font-script: "Pinyon Script", cursive;
+  --font-heading: "Marcellus", Georgia, serif;
+  --font-body: "EB Garamond", Georgia, serif;
+  --font-marathi: "Tiro Devanagari Marathi", serif;
+
+  /* Warm Paper-Art Shadows */
+  --shadow-paper-sm: 0 4px 12px -2px rgb(74 42 32 / 0.08), 0 1px 3px 0 rgb(74 42 32 / 0.05);
+  --shadow-paper-md: 0 10px 28px -6px rgb(74 42 32 / 0.14), 0 2px 8px -2px rgb(201 152 47 / 0.16);
+  --shadow-paper-lg: 0 20px 48px -12px rgb(74 42 32 / 0.22), 0 4px 16px -4px rgb(74 42 32 / 0.1);
+}
+
+:root {
+  color-scheme: light;
+  --lotus-maroon: #8E1B2F;
+  --lotus-rani: #C2185B;
+  --lotus-marigold: #F4A11D;
+  --lotus-gold: #C9982F;
+  --lotus-peach: #FFF1E0;
+  --lotus-brown: #4A2A20;
+}
+
+html {
+  background-color: var(--lotus-peach);
+  color: var(--lotus-brown);
+  font-family: var(--font-body);
+  font-size: 16px;
+  height: 100%;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  background-color: var(--lotus-peach);
+  color: var(--lotus-brown);
+  font-size: 16px;
+  line-height: 1.5;
+  overflow: hidden;
+}
+
+.snap-page {
+  height: 100svh;
+  min-height: 100svh;
+  max-height: 100svh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.heading-glow {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 241, 224, 0.92) 0%,
+    rgba(255, 241, 224, 0.62) 56%,
+    rgba(255, 241, 224, 0) 82%
+  );
+}
+
+/* Marathi typography must never be letter-spaced */
+.font-marathi,
+[lang="mr"],
+[lang="mr"] * {
+  font-family: var(--font-marathi);
+  letter-spacing: 0 !important;
+}
