@@ -16,10 +16,13 @@ export function ClosingSection({ lang }: SectionProps) {
 
   const handleShareWhatsApp = () => {
     const shareUrl = typeof window !== 'undefined' ? window.location.href : '';
+    const summaryLine =
+      lang === 'mr'
+        ? `${content.introLine} · ${content.cityShort}.`
+        : `${content.introLine} ${content.coupleDisplay} · ${content.cityShort}.`;
     const text = [
-      `${content.coupleDisplay} — ${content.title}`,
-      `${content.weddingDateFull} · ${content.cityShort}`,
-      INVITE_META.hashtag,
+      `${content.coupleDisplay} | ${content.title}`,
+      summaryLine,
       shareUrl,
     ]
       .filter(Boolean)
