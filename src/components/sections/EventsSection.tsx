@@ -8,9 +8,9 @@ import { PageScrollArrow } from '../PageScrollArrow';
 import { PondSectionBackdrop } from '../PondSectionBackdrop';
 
 const IMAGES: Record<string, string> = {
-  'haldi-sangeet': '/images/event-haldi.webp',
-  wedding: '/images/event-wedding.webp',
-  reception: '/images/event-reception.webp',
+  'haldi-sangeet': '/images/event-haldi.png',
+  wedding: '/images/event-wedding.png',
+  reception: '/images/event-reception.png',
 };
 
 const group: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.18 } } };
